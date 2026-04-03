@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pyc
+logs/app.log
+data/test_gradebook.json

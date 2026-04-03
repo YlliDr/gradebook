@@ -1,0 +1,76 @@
+{
+    "students": [
+        {
+            "id": 1,
+            "name": "Ylli Dragusha"
+        },
+        {
+            "id": 2,
+            "name": "Arta Berisha"
+        },
+        {
+            "id": 3,
+            "name": "Luan Gashi"
+        },
+        {
+            "id": 4,
+            "name": "John Doe"
+        }
+    ],
+    "courses": [
+        {
+            "code": "CS101",
+            "title": "Intro to CS"
+        },
+        {
+            "code": "MATH201",
+            "title": "Discrete Mathematics"
+        },
+        {
+            "code": "PHY101",
+            "title": "Physics Basics"
+        },
+        {
+            "code": "TEST101",
+            "title": "Testing"
+        }
+    ],
+    "enrollments": [
+        {
+            "student_id": 1,
+            "course_code": "CS101",
+            "grades": [
+                95.0,
+                88.0
+            ]
+        },
+        {
+            "student_id": 1,
+            "course_code": "MATH201",
+            "grades": [
+                91.0
+            ]
+        },
+        {
+            "student_id": 2,
+            "course_code": "CS101",
+            "grades": [
+                78.0
+            ]
+        },
+        {
+            "student_id": 3,
+            "course_code": "MATH201",
+            "grades": [
+                85.0
+            ]
+        },
+        {
+            "student_id": 4,
+            "course_code": "PHY101",
+            "grades": [
+                87.0
+            ]
+        }
+    ]
+}
